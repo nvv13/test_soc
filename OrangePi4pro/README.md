@@ -91,10 +91,9 @@ Weight:
 ![photo](jpg/OrangePi4proPinout.jpeg)
 
 
-[Schematic Diagram](doc/OPI 4 PRO V1_3_2_20260109.pdf)
+[Schematic Diagram](doc/OPI4PRO_V1_3_2_20260109.pdf)
 
 [Position Diagram](doc/OPi_4_Pro_V1_3_2-DXF.pdf)
 
-[User Manual_v1.4](doc/OrangePi_4_Pro_A733_User Manual_v1.4.pdf)
-
+[User Manual_v1.4](doc/OrangePi_4_Pro_A733_User Manual_v1_4.pdf)
 
