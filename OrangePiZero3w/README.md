@@ -1,7 +1,6 @@
+[Orange-Pi-Zero-3W](http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/service-and-support/Orange-Pi-Zero-3W.html)
 
 [Orange Pi Zero 3W: A New Domestically Developed SBC Foundation with Fully Open-Source Hardware and Software](https://my.oschina.net/u/4537174/blog/19577948#1)
-
-
 
 
 In April 2026, Orange Pi launched the latest iteration of its Zero series— the Orange Pi Zero 3W .
@@ -123,4 +122,10 @@ Which Linux distribution are you most looking forward to Zero 3W supporting? Ope
 
 
 ![pinout](jpg/OrangePi3zeroW_pinout.jpg)
+
+[Position Diagram](OPi_ZERO_3W_V1_2 - Position Diagram.pdf)
+
+[Schematic Diagram](OPI ZERO 3W V1_2 Schematic Diagram.pdf)
+
+[User Manual_v1.0](OrangePi_Zero3W_A733_User Manual_v1.0.pdf)
 
