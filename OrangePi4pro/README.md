@@ -95,5 +95,5 @@ Weight:
 
 [Position Diagram](doc/OPi_4_Pro_V1_3_2-DXF.pdf)
 
-[User Manual_v1_4](doc/OrangePi_4_Pro_A733_User Manual_v1_4.pdf)
+[User Manual v1.4](doc/OrangePi_4_Pro_A733_UserManual_v1_4.pdf)
 
