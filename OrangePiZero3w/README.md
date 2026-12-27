@@ -123,9 +123,9 @@ Which Linux distribution are you most looking forward to Zero 3W supporting? Ope
 
 ![pinout](jpg/OrangePi3zeroW_pinout.jpg)
 
-[Position Diagram](OPi_ZERO_3W_V1_2 - Position Diagram.pdf)
+[Position Diagram](doc/OPi_ZERO_3W_V1_2 - Position Diagram.pdf)
 
-[Schematic Diagram](OPI ZERO 3W V1_2 Schematic Diagram.pdf)
+[Schematic Diagram](doc/OPI ZERO 3W V1_2 Schematic Diagram.pdf)
 
-[User Manual_v1.0](OrangePi_Zero3W_A733_User Manual_v1.0.pdf)
+[User Manual_v1.0](doc/OrangePi_Zero3W_A733_User Manual_v1.0.pdf)
 
