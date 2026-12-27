@@ -120,3 +120,7 @@ Implementation : One CSI channel runs YOLO object detection, while the other per
 
 
 Which Linux distribution are you most looking forward to Zero 3W supporting? OpenHarmony or Armbian? Vote to show your opinion.
+
+
+![pinout](jpg/OrangePi3zeroW_pinout.jpg)
+
