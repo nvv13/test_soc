@@ -1,0 +1,53 @@
+/dts-v1/;
+/plugin/;
+
+/ {
+    fragment@0 {
+        target = <&twi0>;
+        __overlay__ {
+            ac108_a: ac108@3b {
+                compatible = "x-power,ac108_0";
+                reg = <0x3b>;
+                #sound-dai-cells = <0>;
+                data-protocol = <0>;
+                status = "okay";
+            };
+        };
+    };
+
+    fragment@1 {
+        target = <&i2s0_plat>;
+        __overlay__ { status = "okay"; rxfifo-pinmap = <0>; rxfifo-chmap = <0 1 2 3>; };
+    };
+
+    fragment@2 {
+        target = <&i2s0_mach>;
+        __overlay__ { status = "disabled"; };
+    };
+
+    fragment@3 {
+        target-path = "/soc@3000000";
+        __overlay__ {
+            ac108_mach: ac108_mach {
+                compatible = "allwinner,sunxi-snd-mach";
+                soundcard-mach,name = "ac108";
+                soundcard-mach,capture-only;
+                soundcard-mach,format = "dsp_a";
+                soundcard-mach,slot-num = <4>;
+                soundcard-mach,slot-width = <32>;
+                status = "okay";
+                soundcard-mach,frame-master = <&i2s0_plat>;
+                soundcard-mach,bitclock-master = <&i2s0_plat>;
+                ac108_cpu: soundcard-mach,cpu {
+                    sound-dai = <&i2s0_plat>;
+                    soundcard-mach,pll-fs = <1>;
+                    soundcard-mach,mclk-fs = <2>;
+                    soundcard-mach,mclk-fp = <0xac4400 0xbb8000>;
+                };
+                ac108_codec: soundcard-mach,codec {
+                    sound-dai = <&ac108_a>;
+                };
+            };
+        };
+    };
+};
